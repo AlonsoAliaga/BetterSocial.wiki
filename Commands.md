@@ -3,7 +3,7 @@ There is only one command: **/bettersocial**\
 \
 **Aliases available are:**\
 /social\
-/bsocial\
+/bsocial
 
 ## Sub commands
 ### /bettersocial edit
