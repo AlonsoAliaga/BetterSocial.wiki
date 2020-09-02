@@ -1,6 +1,6 @@
-Welcome to the BetterSocial wiki!
+## Welcome to the BetterSocial wiki!
 
-![Logo](IMAGE)
+![Logo](https://imgur.com/qqtjaFr.png)
 
 # BetterSocial
 This plugin adds something that allows player share their social media without unnecessary spam in chat.\
