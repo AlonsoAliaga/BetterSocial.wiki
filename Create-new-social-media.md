@@ -1,7 +1,8 @@
 ## How to create new social media? (items)
-New items created will also CREATE a new column in database with the identifier as column name.\
-Identifier is ALWAYS lowercase internally, so don't use discord, Discord, DISCORD, DiscorD, etc..\
-To create new rewards simply follow the following format:\
+New items created will also **CREATE** a new column in database with the identifier as column name.\
+Identifier is **ALWAYS** lowercase internally, so don't use discord, Discord, DISCORD, DiscorD, etc..\
+\
+To create new rewards simply follow the following format:
 ```yml
 Social: #Main section
   #This is the identifier. This will must be the same in all servers for the same network.
